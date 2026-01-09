@@ -1,0 +1,13 @@
+[font=Poppins][table    style="border: none!important; overflow: hidden; border-radius: 15px; width: auto; padding: 0; margin: 0 auto; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); text-align: center;" bgcolor="#02b689"][tr style="border: none!important; overflow: hidden"][td style="border: none!important; overflow: hidden; padding: 7px"][table    style="line-height: 0.2em;   width: 100%; border-radius: 15px; border: none!important; overflow: hidden; line-height: 0.5em; margin: 0 auto;" bgcolor="#010D05"][tr style="border: none!important; overflow: hidden"][td style="border: none!important; overflow: hidden; padding: 14px"][img]https://2img.net/i.imgur.com/7bG7MXG.png[/img]
+[table    style="border: none!important; border-radius: 40px; overflow: hidden; width: 40%; margin: -2% auto; top: 0.8em; position: relative; z-index: 10; justify-content: center;" bgcolor="02b689"][tr style="border: none!important;"][td style="border: none!important;"][center][color=white][b][size=16]NÃO CUMPRIMENTO DE META[/size][/b][/color][/center][/td][/tr][/table]
+[table    style="width: 100%; border-radius: 15px; border: none!important; overflow: hidden; position: relative; z-index: 1; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);line-height: 1.4em; margin: 0 auto;" bgcolor="ffffff"][tr style="border: none!important; overflow: hidden"][td style="border: none!important; overflow: hidden"]
+
+Olá, [color=#02b689][b]{USERNAME}[/b][/color]
+[center][table     style="width: 20%; border-radius: 10px;border: none!important; overflow: hidden; line-height: 1em; margin-top:1em" bgcolor="02b689"][tr style="border: none!important; overflow: hidden"][td style="border: none!important; overflow: hidden;  padding: 1px"][/td][/tr][/table][/center]
+
+[justify]Enquanto [b]{CARGO}[/b] da [b][color=#02b689]Ordem Militar[/color][/b], torna-se de extrema importância o cumprimento de suas metas. Esta notificação serve apenas como um aviso para evitar possíveis punições. Portanto, busque cumprir sua meta o quanto antes. [b][url=https://www.policiarcc.com/f128-ordem-militar][color=#02b689]Clique aqui para acessar o subfórum![/color][/url][/b][/justify]
+
+[/td][/tr][/table]
+
+[size=11][color=white]<i class="fas fa-code"></i> Desenvolvido por [b].Brendon[/b] | Todos os direitos reservados à [b]Ordem Militar[/b].[/color][/size]
+[/td][/tr][/table][/td][/tr][/table][/font]
